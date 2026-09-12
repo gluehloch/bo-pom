@@ -5,6 +5,13 @@
         <author email="andre.winkler@web.de">Andre Winkler</author>
     </properties>
     <body>
+        <!-- Under construction -->
+        <release version="betoffice-pom-1.16.1" date="2026-09-12" description="Dependency updates">
+            <action dev="andrewinkler" type="update" date="2026-09-12">
+                Added spring-beans as dependency.
+            </action>
+        </release>
+    
         <!-- RELEASED -->
         <release version="betoffice-pom-1.16.0" date="2026-03-05" description="Spring, Hibernate and other dependency updates">
             <action dev="andrewinkler" type="update" date="2026-03-05">

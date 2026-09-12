@@ -10,7 +10,7 @@
     </parent>
     <groupId>de.winkler.betoffice</groupId>
     <artifactId>betoffice-maven-parent</artifactId>
-    <version>1.16.0</version>
+    <version>1.16.1-SNAPSHOT</version>
     <name>Betoffice Parent POM</name>
     <packaging>pom</packaging>
     <description>
@@ -168,6 +168,11 @@
         </dependency>
 
         <!-- Springframework. -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-beans</artifactId>
+            <version>${org.springframework.version}</version>
+        </dependency>     
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-tx</artifactId>
