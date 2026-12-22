@@ -8,7 +8,7 @@
     </parent>
     <groupId>de.winkler.betoffice</groupId>
     <artifactId>betoffice-maven-parent</artifactId>
-    <version>1.16.1-SNAPSHOT</version>
+    <version>1.16.1</version>
     <name>Betoffice Parent POM</name>
     <packaging>pom</packaging>
     <description>
@@ -25,7 +25,7 @@
     <scm>
         <connection>scm:git:https://github.com/gluehloch/bo-pom</connection>
         <developerConnection>scm:git:git@github.com:gluehloch/bo-pom.git</developerConnection>
-        <tag>betoffice-maven-parent-1.16.1</tag>
+        <tag>v1.16.1</tag>
     </scm>
 
     <!-- =================================================================== -->
