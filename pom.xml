@@ -303,6 +303,7 @@
 
 
   <scm>
+    <developerConnection>scm:git:git@github.com:gluehloch/bo-pom.git</developerConnection>
     <tag>betoffice-maven-parent-1.16.1</tag>
   </scm>
 </project>
