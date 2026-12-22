@@ -6,6 +6,8 @@
     </properties>
     <body>
         <!-- Under construction -->
+
+        <!-- RELEASED -->
         <release version="betoffice-pom-1.16.1" date="2026-09-12" description="Dependency updates">
             <action dev="andrewinkler" type="update" date="2026-09-12">
                 Added spring-beans as dependency.
